@@ -1,0 +1,6 @@
+# PyTorch et datasets/transforms torchvision
+torch>=2.0
+torchvision>=0.15
+
+# Journalisation des métriques d'entraînement
+tensorboard>=2.12
