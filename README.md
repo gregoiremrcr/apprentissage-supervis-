@@ -71,13 +71,13 @@ Le dataset est téléchargé automatiquement dans le dossier `data/` s'il n'est 
 ### MLP
 
 ```powershell
-python train.py --epochs 20 --batch-size 64
+python train.py --epochs 1 --batch-size 64
 ```
 
 ### CNN
 
 ```powershell
-python train_cnn.py --epochs 20 --batch-size 32
+python train_cnn.py --epochs 10--batch-size 32
 ```
 
 ### ResNet18
